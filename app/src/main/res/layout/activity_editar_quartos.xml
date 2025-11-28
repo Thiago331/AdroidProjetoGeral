@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#1E293B"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Editar Quarto"
+        android:textColor="#F9FBFC"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Atualize as informações estruturais."
+        android:textColor="#CBD5E1" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="#212E40"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#0EA5E9"
+            android:hint="Número"
+            android:text="212"
+            android:inputType="number"
+            android:padding="12dp"
+            android:textColor="#F9FBFC"
+            android:textColorHint="#94A3B8" />
+
+        <!-- Representação estática do seletor para manter a aparência sem recursos externos -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#0F1724"
+            android:drawableEnd="@android:drawable/arrow_down_float"
+            android:drawablePadding="8dp"
+            android:padding="12dp"
+            android:text="Localização: Torre A / Torre B / UTI"
+            android:textColor="#F9FBFC" />
+
+        <!-- Representação estática do seletor para manter a aparência sem recursos externos -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#0F1724"
+            android:drawableEnd="@android:drawable/arrow_down_float"
+            android:drawablePadding="8dp"
+            android:padding="12dp"
+            android:text="Tipo de quarto: Enfermaria / UTI / Isolamento"
+            android:textColor="#F9FBFC" />
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#0EA5E9"
+            android:hint="Capacidade"
+            android:text="3"
+            android:inputType="number"
+            android:padding="12dp"
+            android:textColor="#F9FBFC"
+            android:textColorHint="#94A3B8" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:gravity="end"
+        android:orientation="horizontal">
+
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#475569"
+            android:text="Cancelar"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:backgroundTint="#0EA5E9"
+            android:text="Atualizar quarto"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+</LinearLayout>
+

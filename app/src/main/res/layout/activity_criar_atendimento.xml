@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1E293B"
+    android:fillViewport="true">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- 1. CABEÇALHO -->
+        <TextView
+            android:id="@+id/textViewTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/criar_novo_atendimento"
+            android:textColor="#F9FBFC"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textViewSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/cadastre_os_dados_essenciais_do_atendimento"
+            android:textColor="#CBD5E1" />
+
+        <!-- 2. CARD DE INFORMAÇÕES DO ATENDIMENTO -->
+        <!-- O comentário foi movido para fora da tag -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="#25313F">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/informa_es_do_atendimento"
+                android:textColor="#F9FBFC"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/spinnerPaciente"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="12dp"
+                android:popupBackground="#0F1724" />
+
+            <Spinner
+                android:id="@+id/spinnerMedico"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="12dp"
+                android:popupBackground="#0F1724" />
+
+            <EditText
+                android:id="@+id/editTextAcompanhante"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="#0EA5E9"
+                android:hint="@string/acompanhante_opcional"
+                android:inputType="textPersonName"
+                android:minHeight="48dp"
+                android:padding="12dp"
+                android:textColor="#F9FBFC"
+                android:textColorHint="#94A3B8" />
+        </LinearLayout>
+
+        <!-- 3. CARD DE CONDIÇÕES E DIAGNÓSTICO -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="#25313F">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/condi_es_e_diagn_stico"
+                android:textColor="#F9FBFC"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/spinnerDiagnostico"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="12dp"
+                android:popupBackground="#0F1724" />
+
+            <Spinner
+                android:id="@+id/StatusMonitoramento"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="12dp"
+                android:popupBackground="#0F1724" />
+
+            <EditText
+                android:id="@+id/editTextCondicoes"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="#0EA5E9"
+                android:gravity="top"
+                android:hint="@string/condi_es_pr_existentes"
+                android:inputType="textMultiLine"
+                android:padding="12dp"
+                android:textColor="#F9FBFC"
+                android:textColorHint="#94A3B8" />
+        </LinearLayout>
+
+        <!-- 4. CARD DE TRATAMENTO E OBSERVAÇÕES -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="#25313F">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tratamento_e_observa_es"
+                android:textColor="#F9FBFC"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/editTextTratamento"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="#0EA5E9"
+                android:gravity="top"
+                android:hint="@string/tratamento_sugerido"
+                android:inputType="textMultiLine"
+                android:padding="12dp"
+                android:textColor="#F9FBFC"
+                android:textColorHint="#94A3B8" />
+
+            <EditText
+                android:id="@+id/editTextObservacoes"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="#0EA5E9"
+                android:gravity="top"
+                android:hint="@string/observa_es_adicionais"
+                android:inputType="textMultiLine"
+                android:padding="12dp"
+                android:textColor="#F9FBFC"
+                android:textColorHint="#94A3B8" />
+        </LinearLayout>
+
+        <!-- 5. BOTÕES DE AÇÃO -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:gravity="end"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnCancelar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#475569"
+                android:text="Cancelar"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnCriarAtendimento"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="#0EA5E9"
+                android:text="Criar Atendimento"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+    </LinearLayout> <!-- Fechamento do LinearLayout principal -->
+
+</ScrollView> <!-- Fechamento do ScrollView, o duplicado foi removido -->

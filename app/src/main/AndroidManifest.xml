@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AndroideProjetoGeral">
+        <activity
+            android:name=".new2"
+            android:exported="false" />
+        <activity
+            android:name=".login"
+            android:exported="false" />
+        <activity
+            android:name=".listarUsuarios"
+            android:exported="false" />
+        <activity
+            android:name=".listarquartos"
+            android:exported="false" />
+        <activity
+            android:name=".infoFuncionario"
+            android:exported="false" />
+        <activity
+            android:name=".home"
+            android:exported="false" />
+        <activity
+            android:name=".editarQuartos"
+            android:exported="false" />
+        <activity
+            android:name="com.example.ListarPacientes"
+            android:exported="false" />
+        <activity
+            android:name=".ListarNotificacoes"
+            android:exported="false" />
+        <activity
+            android:name=".ListarLeituras"
+            android:exported="false" />
+        <activity
+            android:name=".ListarFuncionarios"
+            android:exported="false" />
+        <activity
+            android:name=".ListarAtendimentos"
+            android:exported="false" />
+        <activity
+            android:name=".InfoQuarto"
+            android:exported="false" />
+        <activity
+            android:name=".InfoPaciente"
+            android:exported="false" />
+        <activity
+            android:name=".InfoNotificacao"
+            android:exported="false" />
+        <activity
+            android:name=".InfoLeitura"
+            android:exported="false" />
+        <activity
+            android:name=".InfoAtendimento"
+            android:exported="false" />
+        <activity
+            android:name=".EditarUsuarios"
+            android:exported="false" />
+        <activity
+            android:name=".EditarPacientes"
+            android:exported="false" />
+        <activity
+            android:name=".EditarFuncionarios"
+            android:exported="false" />
+        <activity
+            android:name=".EditarAtendimentos"
+            android:exported="false" />
+        <activity
+            android:name=".CriarUsuarios"
+            android:exported="false" />
+        <activity
+            android:name=".CriarQuartos"
+            android:exported="false" />
+        <activity
+            android:name=".CriarPacientes"
+            android:exported="false" />
+        <activity
+            android:name=".CriarFuncionarios"
+            android:exported="false" />
+        <activity
+            android:name=".CriarAtendimento"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
