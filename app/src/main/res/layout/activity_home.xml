@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#1E293B">
@@ -46,6 +47,7 @@
                 android:orientation="horizontal">
 
                 <Button
+                    android:id="@+id/buttonFuncionarios"
                     android:layout_width="0dp"
                     android:layout_height="48dp"
                     android:layout_marginEnd="8dp"
@@ -54,6 +56,7 @@
                     android:text="Funcionários" />
 
                 <Button
+                    android:id="@+id/buttonPacientes"
                     android:layout_width="0dp"
                     android:layout_height="48dp"
                     android:layout_marginEnd="8dp"
@@ -62,6 +65,7 @@
                     android:text="Pacientes" />
 
                 <Button
+                    android:id="@+id/buttonAtendimentos"
                     android:layout_width="0dp"
                     android:layout_height="48dp"
                     android:layout_marginEnd="8dp"
@@ -70,6 +74,7 @@
                     android:text="Atendimentos" />
 
                 <Button
+                    android:id="@+id/buttonQuartos"
                     android:layout_width="0dp"
                     android:layout_height="48dp"
                     android:layout_weight="1"
